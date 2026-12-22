@@ -4,7 +4,7 @@ class Solution(object):
         :type n: int
         :rtype: int
         """
-        if(n % 2 == 0):
+        if(n%2 == 0):
             return n
         else:
-            return 2*n
+            return n*2
